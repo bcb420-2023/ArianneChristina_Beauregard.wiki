@@ -1,7 +1,7 @@
 Welcome to the ArianneChristina_Beauregard wiki!
 
 # About
-I'm Arianne and I'm a fourth year Bioinformatics and Computational Biology specialist and Computer Science major. 
+I'm Arianne and I'm a fourth year Bioinformatics and Computational Biology specialist and Computer Science major student at UofT. 
 
 Email: arianne.beauregard@mail.utoronto.ca
 
