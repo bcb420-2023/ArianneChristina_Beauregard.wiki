@@ -9,3 +9,6 @@ Email: arianne.beauregard@mail.utoronto.ca
 - [0 Journal Template](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/0-Journal-Template)
 - [1.1 Account Set Up](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/1.1-Account-Set-Up)
 - [1.2 Docker](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/1.2-Docker)
+
+# Insight!
+- [Insights page](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/Insights!)
