@@ -9,6 +9,8 @@ Actual time:
 
 # Results
 
+# Issues and Troubleshooting
+
 # Conclusion
 
 # References
