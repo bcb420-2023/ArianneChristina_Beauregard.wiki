@@ -11,7 +11,7 @@ Actual time:
     - Run this command:
 ``` docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023 ```
     - Open browser to localhost:8787
-    - enter username and password
+    - Enter username and password to RStudio
 
 # Results
 - Docker installed
