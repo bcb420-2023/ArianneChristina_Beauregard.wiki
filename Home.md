@@ -11,4 +11,4 @@ Email: arianne.beauregard@mail.utoronto.ca
 - [1.2 Docker](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/1.2-Docker)
 
 # Insights!
-- [Insights page](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/Insights!)
+- [Link to insights](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/Insights!)
