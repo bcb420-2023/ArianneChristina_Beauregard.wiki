@@ -6,5 +6,5 @@ I'm Arianne and I'm a fourth year Bioinformatics and Computational Biology speci
 Email: arianne.beauregard@mail.utoronto.ca
 
 # Journal Entries
-- [0. Journal Template](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/0-Journal-Template)
-- [1. Account Set Up](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/1.-Account-Set-Up)
+- [0 Journal Template](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/0-Journal-Template)
+- [1.1 Account Set Up](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/1.1-Account-Set-Up)
