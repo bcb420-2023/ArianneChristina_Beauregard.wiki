@@ -25,22 +25,13 @@ Actual time:
 
 ## Normalization
 - Dataset had ERCC RNA controls
-- Followed convention from here (in supplementary materials)
+- Followed convention from [here](https://academic.oup.com/bib/article/19/5/776/3056951) (in supplementary materials)
 
 
-
-
+## Submission 
 To check if compiles:
 ```docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/ArianneChristina_Beauregard/Assignment1/Assignment1.nb.html',output_file='/home/rstudio/projects/test.html')" > processing_output_filename```
 
-
-# Results
-
-# Issues and Troubleshooting
-- Tried using getSQLiteFile() function, but error
-- Solution: Manually downloaded from https://gbnci.cancer.gov/geo/GEOmetadb.sqlite.gz
-
-# Conclusions
 
 # References
 Evans C, Hardin J, Stoebel DM. Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. Brief Bioinform. 2018 Sep 28;19(5):776-792. doi: 10.1093/bib/bbx008. PMID: 28334202; PMCID: PMC6171491. (for selecting normalization)
