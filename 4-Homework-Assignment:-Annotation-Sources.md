@@ -12,15 +12,11 @@ GeneMANIA interaction networks are available for download in plain text format. 
 The data includes a table of recognised identifiers (filename: identifier_mappings.txt). These include preferred gene names (from HUGO), Ensembl Gene and Protein IDs, Entrez Gene IDs, RefSeq Protein IDs and Uniprot IDs. The preferred gene name will be included in the interaction network produced on GeneMANIA, but any of these recognised identifiers will be accepted when inputting a list of genes. 
 
 ## Using GeneMANIA
-The user inputs a gene or list of genes to produce a network of functional relationships with other genes. For example, here is the network produced for genes BRCA1 and BRCA2.
+The user inputs a gene or list of genes to produce a network of functional relationships with other genes. For example, below is the network produced for genes BRCA1 and BRCA2.
 
-
-- What sort of data is it? What sort of information does it offer us?
-- When and where was it published? Was it published?
-- Is this annotation set updated regularly or is it a static source?
-- Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-- How is the data formatted and released? Does it exist in some sort of standard file format?
-- What identifiers are associated with these annotations?
+<img src="https://user-images.githubusercontent.com/67937077/221753026-410f4435-c1c2-4aee-bd34-a7f90bca0444.jpg" alt="BRCA1 and BRCA2 GeneMANIA output" width=50%>
+<br/><br/>
+The user can interact with the network get information on genes and interactions. A comprehensive report of the output, including information on the networks, attributes, genes, functions and interactions, is available for download.
 
 
 
