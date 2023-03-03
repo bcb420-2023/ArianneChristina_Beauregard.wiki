@@ -30,7 +30,7 @@ Number of genes in both query and geneset: 40
 
 
 ### Reactome
-Top term: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell(REAC:R-HSA-198933)\
+Top term: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933)\
 Number of genes in geneset: 181\
 Number of genes in both query and geneset: 46
 
