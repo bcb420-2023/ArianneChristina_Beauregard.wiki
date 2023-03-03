@@ -3,16 +3,19 @@
 ## Top Term in each Data Source
 ### GO: immune system process (GO:0002376)
 Number of genes in geneset: 2683
+
 Number of genes in both query and geneset: 287
 
 
 ### REACT: Immune System (REAC:R-HSA-168256)
 Number of genes in geneset: 2041
+
 Number of genes in both query and geneset: 217
 
 
 ### WikiPathways: TYROBP causal network in microglia (WP:WP3945)
 Number of genes in geneset: 60
+
 Number of genes in both query and geneset: 27
 
 
