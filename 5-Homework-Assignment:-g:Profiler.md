@@ -43,9 +43,6 @@ Number of genes in both query and geneset: 27
 ## Ovarian cancer subtype
 This list likely represents the immunoreactive ovarian cancer expression subtype. 
 
-
-Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-
 ## TFEC
 The TFEC gene is returned in the following GO biological process terms:
 - response to stimulus (GO:0050896)
@@ -54,7 +51,6 @@ The TFEC gene is returned in the following GO biological process terms:
 - positive regulation of biological process (GO:0048518)
 
 The TFEC gene is not returned in any Reactome or WikiPathways terms. 
-
 
 
 # References
