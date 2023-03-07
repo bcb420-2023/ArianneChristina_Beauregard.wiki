@@ -41,7 +41,7 @@ Number of genes in geneset: 60\
 Number of genes in both query and geneset: 27
 
 ## Ovarian cancer subtype
-This list likely represents the immunoreactive ovarian cancer expression subtype. 
+Since the top terms are mostly related to the immune system, this list likely represents the immunoreactive ovarian cancer expression subtype. 
 
 ## TFEC
 The TFEC gene is returned in the following GO biological process terms:
