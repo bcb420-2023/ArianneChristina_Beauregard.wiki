@@ -13,6 +13,7 @@ Email: arianne.beauregard@mail.utoronto.ca
 - [3 Assignment 1](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/3-Assignment-1)
 - [4 Homework Assignment: Annotation Sources](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/4-Homework-Assignment:-Annotation-Sources)
 - [5 Homework Assignment: g:Profiler](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/5-Homework-Assignment:-g:Profiler)
+- [6 Assignment 2](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/6-Assignment-2)
 
 # Insights!
 - [Link to insights](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/Insights!)
