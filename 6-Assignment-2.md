@@ -6,7 +6,7 @@
 - Differential analysis with edgeR
 - Threshold ORA
     - Used PANTHER initially, decided to use g:Profiler instead so I could do it within R
-- Interpretation
+- Interpretation of ORA results
 
 
 
