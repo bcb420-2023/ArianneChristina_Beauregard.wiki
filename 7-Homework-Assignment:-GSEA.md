@@ -9,10 +9,10 @@
     - Set Collapse/Remap to gene symbols to No_Collapse (to use dataset as is)
 
 
-## Questions
-1. Explain the reasons for using each of the above parameters.
+## Parameters setting
+The maximum size is set to 200 to ensure that large, broad genesets that are not directly related to our pathways off interest are not included in the analysis. Large genesets are also very computationally heavy to analyse. 
 
-Setting the geneset size to the range 15-200 prevents finding significantly enriched genesets that are either too specific or too broad.
+The minimum size is set to 15 to prevent small, over-specific genesets that may not capture the the full context of the phenotypes of interest from being included in the analysis. 
 
 ## Top gene sets for subtypes
 ### Mesenchymal
@@ -33,3 +33,7 @@ Geneset: HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_
 * FDR: 0.0
 * Number of genes in leading edge = size $\times$ leading edge tags percentage = 79 $\times$ 0.73 $\approx$ 58
 * Top gene associated with geneset: PROCR
+
+
+
+# References
