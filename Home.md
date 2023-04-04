@@ -15,6 +15,7 @@ Email: arianne.beauregard@mail.utoronto.ca
 - [5 Homework Assignment: g:Profiler](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/5-Homework-Assignment:-g:Profiler)
 - [6 Assignment 2](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/6-Assignment-2)
 - [7 Homework Assignment: GSEA](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/7-Homework-Assignment:-GSEA)
+- [8 Assignment 3](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/8-Assignment-3)
 
 # Insights!
 - [Link to insights](https://github.com/bcb420-2023/ArianneChristina_Beauregard/wiki/Insights!)
