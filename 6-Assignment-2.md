@@ -1,5 +1,10 @@
 # Assignment 2 - Differential Gene expression and Preliminary ORA
 
+# Time
+Estimated time: 12h
+
+Actual time: About 10h
+
 # Steps
 ## Differential Gene Expression
 - Saved normalized expression set and sample data from Assignment 1 into RDA file
