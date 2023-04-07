@@ -4,7 +4,7 @@
 # Time
 Estimated time: 2h
 
-Actual time: 
+Actual time: 1h
 
 # Steps
 ## Create own Docker image built from course base Docker image:
