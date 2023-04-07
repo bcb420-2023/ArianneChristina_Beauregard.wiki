@@ -2,7 +2,7 @@
 # Time
 Estimated time: 12 hours
 
-Actual time: 10-12 hours
+Actual time: 12 hours
 
 # Steps
 ## Non-thresholded Gene set Enrichment Analysis with GSEA
