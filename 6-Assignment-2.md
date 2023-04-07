@@ -7,10 +7,10 @@
 - Used edgeR for differential analysis
     - chose edgeR as it id designed for differential expression analysis of RNA-seq expression profiles with biological replicates
 
-## Threshold ORA
+## Threshold over-representation analysis
 - Thresholded gene set enrichment analysis for genes that were significantly up-regulated or down-regulated
 - Used PANTHER initially, decided to use g:Profiler instead so I could do it within R
-- Interpretation of ORA results
+- Interpretation of results
 
 ## Issues
 - Adding figure captions
