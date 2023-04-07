@@ -1,9 +1,9 @@
 # Assignment 1 - Data set selection and initial Processing
 
 # Time
-Estimated time: 
+Estimated time: 12h
 
-Actual time: 
+Actual time: About 12h over several days
 
 # Steps
 ## Select a dataset
