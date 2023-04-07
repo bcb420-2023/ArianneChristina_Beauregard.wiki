@@ -12,12 +12,12 @@
 - Used PANTHER initially, decided to use g:Profiler instead so I could do it within R
 - Interpretation of results
 
-## Issues
+# Issues
 - Adding figure captions
     - added fig.cap = "my caption", didn't show up
     - Solution: manually added captions with out using fig.cap option 
 
-## Submission
+# Submission
 To check if it compiles: 
 ```
 docker run --rm -it -v "$(pwd)":/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/name_of_rmd.Rmd',output_file='/home/rstudio/projects/name_of_html.html')" > processing_output_filename
