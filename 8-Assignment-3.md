@@ -7,7 +7,10 @@ Actual time: 10-12 hours
 # Steps
 1. Non-thresholded Gene set Enrichment Analysis with GSEA
 2. Visualisation your GSEA results in Cytoscape
+    - Used EnrichmentMap to create enrichment map
+    - Used AutoAnnotate to cluster gene sets
 3. Interpret results
+    - Used GeneMANIA to create gene network for Sterol Metabolic Process GO Biological Process Gene Set [GO:0016125](http://amigo.geneontology.org/amigo/term/GO:0016125)
 
 # Results
 [Link to Assignment 3](https://github.com/bcb420-2023/ArianneChristina_Beauregard/blob/main/Assignment3/A3_ArianneBeauregard.nb.html)
