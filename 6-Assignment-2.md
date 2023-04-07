@@ -13,3 +13,4 @@
 ## Issues
 - Adding figure captions
     - added fig.cap = "my caption", didn't show up
+    - Solution: manually added captions with out using fig.cap option 
